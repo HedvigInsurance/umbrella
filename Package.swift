@@ -16,8 +16,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "HedvigShared",
-      url: "https://github.com/HedvigInsurance/umbrella/releases/download/0.0.20261228021929/HedvigShared.xcframework.zip",
-      checksum: "a03938023281f18b8f8b5cc4f41d468215278f32f566e6a8a408d0f5b607c36c"
+      url: "https://github.com/HedvigInsurance/umbrella/releases/download/0.0.20261229022520/HedvigShared.xcframework.zip",
+      checksum: "6fcb6a4d3aec3732dd513766199c18fadc0939b9b58f6ae0eab91defb636b93a"
     )
   ]
 )
